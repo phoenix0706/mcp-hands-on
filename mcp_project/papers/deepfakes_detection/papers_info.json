@@ -1,0 +1,64 @@
+{
+  "2412.17924v2": {
+    "title": "Are audio DeepFake detection models polyglots?",
+    "authors": [
+      "Bart\u0142omiej Marek",
+      "Piotr Kawa",
+      "Piotr Syga"
+    ],
+    "summary": "Since the majority of audio DeepFake (DF) detection methods are trained on English-centric datasets, their applicability to non-English languages remains largely unexplored. In this work, we present a benchmark for the multilingual audio DF detection challenge by evaluating various adaptation strategies. Our experiments focus on analyzing models trained on English benchmark datasets, as well as intra-linguistic (same-language) and cross-linguistic adaptation approaches. Our results indicate considerable variations in detection efficacy, highlighting the difficulties of multilingual settings. We show that limiting the dataset to English negatively impacts the efficacy, while stressing the importance of the data in the target language.",
+    "pdf_url": "https://arxiv.org/pdf/2412.17924v2",
+    "published": "2024-12-23"
+  },
+  "2305.06564v4": {
+    "title": "Undercover Deepfakes: Detecting Fake Segments in Videos",
+    "authors": [
+      "Sanjay Saha",
+      "Rashindrie Perera",
+      "Sachith Seneviratne",
+      "Tamasha Malepathirana",
+      "Sanka Rasnayaka",
+      "Deshani Geethika",
+      "Terence Sim",
+      "Saman Halgamuge"
+    ],
+    "summary": "The recent renaissance in generative models, driven primarily by the advent of diffusion models and iterative improvement in GAN methods, has enabled many creative applications. However, each advancement is also accompanied by a rise in the potential for misuse. In the arena of the deepfake generation, this is a key societal issue. In particular, the ability to modify segments of videos using such generative techniques creates a new paradigm of deepfakes which are mostly real videos altered slightly to distort the truth. This paradigm has been under-explored by the current deepfake detection methods in the academic literature. In this paper, we present a deepfake detection method that can address this issue by performing deepfake prediction at the frame and video levels. To facilitate testing our method, we prepared a new benchmark dataset where videos have both real and fake frame sequences with very subtle transitions. We provide a benchmark on the proposed dataset with our detection method which utilizes the Vision Transformer based on Scaling and Shifting to learn spatial features, and a Timeseries Transformer to learn temporal features of the videos to help facilitate the interpretation of possible deepfakes. Extensive experiments on a variety of deepfake generation methods show excellent results by the proposed method on temporal segmentation and classical video-level predictions as well. In particular, the paradigm we address will form a powerful tool for the moderation of deepfakes, where human oversight can be better targeted to the parts of videos suspected of being deepfakes. All experiments can be reproduced at: github.com/rgb91/temporal-deepfake-segmentation.",
+    "pdf_url": "https://arxiv.org/pdf/2305.06564v4",
+    "published": "2023-05-11"
+  },
+  "2303.14612v2": {
+    "title": "Deepfake in the Metaverse: Security Implications for Virtual Gaming, Meetings, and Offices",
+    "authors": [
+      "Shahroz Tariq",
+      "Alsharif Abuadbba",
+      "Kristen Moore"
+    ],
+    "summary": "The metaverse has gained significant attention from various industries due to its potential to create a fully immersive and interactive virtual world. However, the integration of deepfakes in the metaverse brings serious security implications, particularly with regard to impersonation. This paper examines the security implications of deepfakes in the metaverse, specifically in the context of gaming, online meetings, and virtual offices. The paper discusses how deepfakes can be used to impersonate in gaming scenarios, how online meetings in the metaverse open the door for impersonation, and how virtual offices in the metaverse lack physical authentication, making it easier for attackers to impersonate someone. The implications of these security concerns are discussed in relation to the confidentiality, integrity, and availability (CIA) triad. The paper further explores related issues such as the darkverse, and digital cloning, as well as regulatory and privacy concerns associated with addressing security threats in the virtual world.",
+    "pdf_url": "https://arxiv.org/pdf/2303.14612v2",
+    "published": "2023-03-26"
+  },
+  "2509.26471v1": {
+    "title": "On Deepfake Voice Detection -- It's All in the Presentation",
+    "authors": [
+      "H\u00e9ctor Delgado",
+      "Giorgio Ramondetti",
+      "Emanuele Dalmasso",
+      "Gennady Karvitsky",
+      "Daniele Colibro",
+      "Haydar Talib"
+    ],
+    "summary": "While the technologies empowering malicious audio deepfakes have dramatically evolved in recent years due to generative AI advances, the same cannot be said of global research into spoofing (deepfake) countermeasures. This paper highlights how current deepfake datasets and research methodologies led to systems that failed to generalize to real world application. The main reason is due to the difference between raw deepfake audio, and deepfake audio that has been presented through a communication channel, e.g. by phone. We propose a new framework for data creation and research methodology, allowing for the development of spoofing countermeasures that would be more effective in real-world scenarios. By following the guidelines outlined here we improved deepfake detection accuracy by 39% in more robust and realistic lab setups, and by 57% on a real-world benchmark. We also demonstrate how improvement in datasets would have a bigger impact on deepfake detection accuracy than the choice of larger SOTA models would over smaller models; that is, it would be more important for the scientific community to make greater investment on comprehensive data collection programs than to simply train larger models with higher computational demands.",
+    "pdf_url": "https://arxiv.org/pdf/2509.26471v1",
+    "published": "2025-09-30"
+  },
+  "2306.02487v1": {
+    "title": "Discussion Paper: The Threat of Real Time Deepfakes",
+    "authors": [
+      "Guy Frankovits",
+      "Yisroel Mirsky"
+    ],
+    "summary": "Generative deep learning models are able to create realistic audio and video. This technology has been used to impersonate the faces and voices of individuals. These ``deepfakes'' are being used to spread misinformation, enable scams, perform fraud, and blackmail the innocent. The technology continues to advance and today attackers have the ability to generate deepfakes in real-time. This new capability poses a significant threat to society as attackers begin to exploit the technology in advances social engineering attacks. In this paper, we discuss the implications of this emerging threat, identify the challenges with preventing these attacks and suggest a better direction for researching stronger defences.",
+    "pdf_url": "https://arxiv.org/pdf/2306.02487v1",
+    "published": "2023-06-04"
+  }
+}

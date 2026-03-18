@@ -1,0 +1,55 @@
+{
+  "2301.07516v1": {
+    "title": "Quality Attributes Optimization of Software Architecture: Research Challenges and Directions",
+    "authors": [
+      "Daniele Di Pompeo",
+      "Michele Tucci"
+    ],
+    "summary": "The estimation and improvement of quality attributes in software architectures is a challenging and time-consuming activity. On modern software applications, a model-based representation is crucial to face the complexity of such activity. One main challenge is that the improvement of distinctive quality attributes may require contrasting refactoring actions on the architecture, for instance when looking for trade-off between performance and reliability (or other non-functional quality attributes). In such cases, multi-objective optimization can provide the designer with a more complete view on these trade-offs and, consequently, can lead to identify suitable refactoring actions that take into account independent or even competing objectives.\n  In this paper, we present open challenges and research directions to fill current gaps in the context of multi-objective software architecture optimization.",
+    "pdf_url": "https://arxiv.org/pdf/2301.07516v1",
+    "published": "2023-01-18"
+  },
+  "2301.07500v1": {
+    "title": "Multi-objective Software Architecture Refactoring driven by Quality Attributes",
+    "authors": [
+      "Daniele Di Pompeo",
+      "Michele Tucci"
+    ],
+    "summary": "Architecture optimization is the process of automatically generating design options, typically to enhance software's quantifiable quality attributes, such as performance and reliability. Multi-objective optimization approaches have been used in this situation to assist the designer in selecting appropriate trade-offs between a number of non-functional features. Through automated refactoring, design alternatives can be produced in this process, and assessed using non-functional models.\n  This type of optimization tasks are hard and time- and resource-intensive, which frequently hampers their use in software engineering procedures.\n  In this paper, we present our optimization framework where we examined the performance of various genetic algorithms. We also exercised our framework with two case studies with various levels of size, complexity, and domain served as our test subjects.",
+    "pdf_url": "https://arxiv.org/pdf/2301.07500v1",
+    "published": "2023-01-18"
+  },
+  "1510.08510v1": {
+    "title": "Architectural Consistency Checking in Plugin-Based Software Systems",
+    "authors": [
+      "Timo Greifenberg",
+      "Klaus M\u00fcller",
+      "Bernhard Rumpe"
+    ],
+    "summary": "Manually ensuring that the implementation of a software system is consistent with the software architecture is a laborious and error-prone task. Thus, a variety of approaches towards automated consistency checking have been developed to counteract architecture erosion. However, these approaches lack means to define and check architectural restrictions concerning plugin dependencies, which is required for plugin-based software systems. In this paper, we propose a domain-specific language called Dependency Constraint Language (DepCoL) to facilitate the definition of constraints concerning plugin dependencies. Using DepCoL, it is possible to define constraints affecting groups of plugins, reducing the required specification effort, to formulate constraints for specific plugins only and to refine constraints. Moreover, we provide an Eclipse plugin, which checks whether the software system under development is consistent with the modeled constraints. This enables a seamless integration into the development process to effortless check consistency during development of the software system. In this way, developers are informed about dependency violations immediately and this supports developers in counteracting architecture erosion.",
+    "pdf_url": "https://arxiv.org/pdf/1510.08510v1",
+    "published": "2015-10-28"
+  },
+  "2402.19171v1": {
+    "title": "Towards Assessing Spread in Sets of Software Architecture Designs",
+    "authors": [
+      "Vittorio Cortellessa",
+      "J. Andres Diaz-Pace",
+      "Daniele Di Pompeo",
+      "Michele Tucci"
+    ],
+    "summary": "Several approaches have recently used automated techniques to generate architecture design alternatives by means of optimization techniques. These approaches aim at improving an initial architecture with respect to quality aspects, such as performance, reliability, or maintainability. In this context, each optimization experiment usually produces a different set of architecture alternatives that is characterized by specific settings. As a consequence, the designer is left with the task of comparing such sets to identify the settings that lead to better solution sets for the problem. To assess the quality of solution sets, multi-objective optimization commonly relies on quality indicators. Among these, the quality indicator for the maximum spread estimates the diversity of the generated alternatives, providing a measure of how much of the solution space has been explored. However, the maximum spread indicator is computed only on the objective space and does not consider architectural information (e.g., components structure, design decisions) from the architectural space. In this paper, we propose a quality indicator for the spread that assesses the diversity of alternatives by taking into account architectural features. To compute the spread, we rely on a notion of distance between alternatives according to the way they were generated during the optimization. We demonstrate how our architectural quality indicator can be applied to a dataset from the literature.",
+    "pdf_url": "https://arxiv.org/pdf/2402.19171v1",
+    "published": "2024-02-29"
+  },
+  "1205.4385v2": {
+    "title": "An overview to Software Architecture in Intrusion Detection System",
+    "authors": [
+      "Mehdi Bahrami",
+      "Mohammad Bahrami"
+    ],
+    "summary": "Today by growing network systems, security is a key feature of each network infrastructure. Network Intrusion Detection Systems (IDS) provide defense model for all security threats which are harmful to any network. The IDS could detect and block attack-related network traffic. The network control is a complex model. Implementation of an IDS could make delay in the network. Several software-based network intrusion detection systems are developed. However, the model has a problem with high speed traffic. This paper reviews of many type of software architecture in intrusion detection systems and describes the design and implementation of a high-performance network intrusion detection system that combines the use of software-based network intrusion detection sensors and a network processor board. The network processor which is a hardware-based model could acts as a customized load balancing splitter. This model cooperates with a set of modified content-based network intrusion detection sensors rather than IDS in processing network traffic and controls the high-speed.",
+    "pdf_url": "https://arxiv.org/pdf/1205.4385v2",
+    "published": "2012-05-20"
+  }
+}

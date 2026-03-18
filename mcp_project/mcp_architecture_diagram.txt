@@ -1,0 +1,155 @@
+
+================================================================
+       MODEL CONTEXT PROTOCOL (MCP) - VISUAL ARCHITECTURE
+================================================================
+
+SOURCE: https://modelcontextprotocol.io/docs/concepts/architecture
+
+----------------------------------------------------------------
+                     FULL SYSTEM OVERVIEW
+----------------------------------------------------------------
+
+  +----------------------------------------------------------+
+  |                   HOST APPLICATION                       |
+  |          (e.g. Claude Desktop / IDE / Custom App)        |
+  |                                                          |
+  |   +------------------+      +------------------+        |
+  |   |   MCP CLIENT 1   |      |   MCP CLIENT 2   |        |
+  |   | (1:1 per server) |      | (1:1 per server) |        |
+  |   +--------+---------+      +---------+--------+        |
+  |            |                          |                  |
+  +----------------------------------------------------------+
+               |                          |
+          [Transport]               [Transport]
+         stdio / HTTP              stdio / HTTP
+               |                          |
+  +------------+----------+  +-----------+------------+
+  |       MCP SERVER A    |  |      MCP SERVER B      |
+  |  [Local Process]      |  |  [Remote Service]      |
+  |                       |  |                        |
+  |  +------------------+ |  | +------------------+  |
+  |  |  TOOLS           | |  | |  TOOLS           |  |
+  |  | - Executable fns | |  | | - Executable fns |  |
+  |  | - LLM can invoke | |  | | - LLM can invoke |  |
+  |  +------------------+ |  | +------------------+  |
+  |  +------------------+ |  | +------------------+  |
+  |  |  RESOURCES       | |  | |  RESOURCES       |  |
+  |  | - Files/DB data  | |  | | - Files/DB data  |  |
+  |  | - URI-addressed  | |  | | - URI-addressed  |  |
+  |  +------------------+ |  | +------------------+  |
+  |  +------------------+ |  | +------------------+  |
+  |  |  PROMPTS         | |  | |  PROMPTS         |  |
+  |  | - Templates      | |  | | - Templates      |  |
+  |  | - Reusable flows | |  | | - Reusable flows |  |
+  |  +------------------+ |  | +------------------+  |
+  +-----------+-----------+  +-----------+------------+
+              |                          |
+       [Local Database]           [Remote API / Cloud]
+
+
+================================================================
+                     PROTOCOL LAYER
+================================================================
+
+  ALL MESSAGES USE: JSON-RPC 2.0
+
+  +-----------------------------------------------------------+
+  |  MESSAGE TYPES                                            |
+  |                                                           |
+  |  CLIENT ------[Request]------> SERVER                     |
+  |          <----[Result]-------- SERVER  (success)          |
+  |          <----[Error]--------- SERVER  (failure)          |
+  |  CLIENT <--->[Notification]<-> SERVER  (one-way events)   |
+  +-----------------------------------------------------------+
+
+
+================================================================
+                     TRANSPORT LAYER
+================================================================
+
+  +-------------------------+  +-----------------------------+
+  |   stdio (Local)         |  |   HTTP + SSE (Remote)       |
+  |                         |  |                             |
+  |  Client spawns Server   |  |  Client sends HTTP POST     |
+  |  as a subprocess        |  |  Server pushes via SSE      |
+  |                         |  |                             |
+  |  Best for:              |  |  Best for:                  |
+  |  - Local tools          |  |  - Cloud-hosted servers     |
+  |  - CLI integrations     |  |  - Web integrations         |
+  +-------------------------+  +-----------------------------+
+
+
+================================================================
+                   CONNECTION LIFECYCLE
+================================================================
+
+  CLIENT                                         SERVER
+    |                                               |
+    |----[1. initialize (version + caps)]---------->|
+    |<---[2. capabilities response]-----------------|
+    |----[3. initialized notification]------------->|
+    |                                               |
+    |  === OPERATION PHASE ===                      |
+    |                                               |
+    |----[Request: list_tools]--------------------->|
+    |<---[Result: tools list]------------------------|
+    |----[Request: call_tool]---------------------->|
+    |<---[Result: tool output]----------------------|
+    |----[Request: read_resource]------------------>|
+    |<---[Result: resource data]-------------------|
+    |                                               |
+    |  === SHUTDOWN ===                             |
+    |                                               |
+    |----[Close / Terminate]----------------------->|
+    |                                               |
+
+
+================================================================
+                   SECURITY MODEL
+================================================================
+
+  +-----------------------------------------------------------+
+  |                  HOST ENFORCES                            |
+  |                                                           |
+  |   [User Consent] --> [Access Control] --> [Sandboxing]    |
+  |                                                           |
+  |   * Servers are ISOLATED from each other                  |
+  |   * Servers cannot access each other's data               |
+  |   * Tools require explicit user approval                  |
+  |   * Each server only sees what it is given                |
+  +-----------------------------------------------------------+
+
+
+================================================================
+                   CAPABILITY PRIMITIVES
+================================================================
+
+  +------------------+------------------------------------------+
+  | PRIMITIVE        | PURPOSE                                  |
+  +------------------+------------------------------------------+
+  | TOOLS            | Functions the LLM can CALL/EXECUTE       |
+  |                  | e.g. query DB, call API, run code        |
+  +------------------+------------------------------------------+
+  | RESOURCES        | Data the LLM can READ as context         |
+  |                  | e.g. files, records, live system data    |
+  +------------------+------------------------------------------+
+  | PROMPTS          | Pre-built templates and workflows        |
+  |                  | e.g. standard tasks, argument prompts    |
+  +------------------+------------------------------------------+
+
+
+================================================================
+                   DESIGN PRINCIPLES
+================================================================
+
+  [1] SIMPLICITY      - Easy to build servers, minimal boilerplate
+  [2] COMPOSABILITY   - Stack multiple servers for richer AI
+  [3] SECURITY-FIRST  - Explicit permissions, isolated by default
+  [4] INTEROPERABILITY- Works with any LLM, client, or host
+  [5] EXTENSIBILITY   - Protocol evolves with new capability types
+
+
+================================================================
+  MCP = Standardized context delivery for LLMs
+  One protocol. Many servers. Infinite capabilities.
+================================================================

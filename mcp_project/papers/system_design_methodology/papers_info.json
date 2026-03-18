@@ -1,0 +1,60 @@
+{
+  "1002.1181v1": {
+    "title": "The Design of Circuit-Measuring Collaborative Learning System with Embedded Broker",
+    "authors": [
+      "Fu-Chien Kao",
+      "Siang-Ru Wang",
+      "Ting-Hao Huang"
+    ],
+    "summary": "Recently, the academic community has been giving much attention to Cooperative Learning System, a group learning method combined with pedagogy and social psychology. It allows group members to gain knowledge through collaborations and interactions. Nowadays, most Internet cooperative learning systems are designed to provide students mainly with a convenient online environment to study theoretical courses but rarely with an online environment to operate practical instruments. Hence, this paper designed a 3D online cooperative learning system for operating virtual instruments with circuit-measuring function. By integrating with Virtual Reality, Remote Control Parameter Transmission and embedded system techniques, this system gives learners not only a cooperative learning environment via networking to jointly operate the 3D virtual instruments (for example, multi-meters, power supplies and oscilloscopes) but also the functions of instant messages and 3D puzzles to interact with one another. Therefore, learners can effectively improve learning interests and results.",
+    "pdf_url": "https://arxiv.org/pdf/1002.1181v1",
+    "published": "2010-02-05"
+  },
+  "1907.01117v2": {
+    "title": "Exploring Feasible Design Spaces for Heterogeneous Constraints",
+    "authors": [
+      "Amir M. Mirzendehdel",
+      "Morad Behandish",
+      "Saigopal Nelaturi"
+    ],
+    "summary": "We demonstrate an approach of exploring design spaces to simultaneously satisfy kinematics- and physics-based requirements. We present a classification of constraints and solvers to enable postponing optimization as far down the design workflow as possible. The solvers are organized into two broad classes of design space 'pruning' and 'exploration' by considering the types of constraints they can satisfy. We show that pointwise constraints define feasible design subspaces that can be represented and computed as first-class entities by their maximal feasible elements. The design space is pruned upfront by intersecting maximal elements, without premature optimization. To solve for other constraints, we apply topology optimization (TO), starting from the pruned feasible space. The optimization is steered by a topological sensitivity field (TSF) that measures the global changes in violation of constraints with respect to local topological punctures. The TSF for global objective functions is augmented with TSF for global constraints, and penalized/filtered to incorporate local constraints, including set constraints converted to differentiable (in)equality constraints. We demonstrate application of the proposed workflow to nontrivial examples in design and manufacturing. Among other examples, we show how to explore pruned design spaces via TO to simultaneously satisfy physics-based constraints (e.g., minimize compliance and mass) as well as kinematics-based constraints (e.g., maximize accessibility for machining).",
+    "pdf_url": "https://arxiv.org/pdf/1907.01117v2",
+    "published": "2019-07-02"
+  },
+  "2507.14739v1": {
+    "title": "CANDoSA: A Hardware Performance Counter-Based Intrusion Detection System for DoS Attacks on Automotive CAN bus",
+    "authors": [
+      "Franco Oberti",
+      "Stefano Di Carlo",
+      "Alessandro Savino"
+    ],
+    "summary": "The Controller Area Network (CAN) protocol, essential for automotive embedded systems, lacks inherent security features, making it vulnerable to cyber threats, especially with the rise of autonomous vehicles. Traditional security measures offer limited protection, such as payload encryption and message authentication. This paper presents a novel Intrusion Detection System (IDS) designed for the CAN environment, utilizing Hardware Performance Counters (HPCs) to detect anomalies indicative of cyber attacks. A RISC-V-based CAN receiver is simulated using the gem5 simulator, processing CAN frame payloads with AES-128 encryption as FreeRTOS tasks, which trigger distinct HPC responses. Key HPC features are optimized through data extraction and correlation analysis to enhance classification efficiency. Results indicate that this approach could significantly improve CAN security and address emerging challenges in automotive cybersecurity.",
+    "pdf_url": "https://arxiv.org/pdf/2507.14739v1",
+    "published": "2025-07-19"
+  },
+  "2103.15750v2": {
+    "title": "Enabling Design Methodologies and Future Trends for Edge AI: Specialization and Co-design",
+    "authors": [
+      "Cong Hao",
+      "Jordan Dotzel",
+      "Jinjun Xiong",
+      "Luca Benini",
+      "Zhiru Zhang",
+      "Deming Chen"
+    ],
+    "summary": "Artificial intelligence (AI) technologies have dramatically advanced in recent years, resulting in revolutionary changes in people's lives. Empowered by edge computing, AI workloads are migrating from centralized cloud architectures to distributed edge systems, introducing a new paradigm called edge AI. While edge AI has the promise of bringing significant increases in autonomy and intelligence into everyday lives through common edge devices, it also raises new challenges, especially for the development of its algorithms and the deployment of its services, which call for novel design methodologies catered to these unique challenges. In this paper, we provide a comprehensive survey of the latest enabling design methodologies that span the entire edge AI development stack. We suggest that the key methodologies for effective edge AI development are single-layer specialization and cross-layer co-design. We discuss representative methodologies in each category in detail, including on-device training methods, specialized software design, dedicated hardware design, benchmarking and design automation, software/hardware co-design, software/compiler co-design, and compiler/hardware co-design. Moreover, we attempt to reveal hidden cross-layer design opportunities that can further boost the solution quality of future edge AI and provide insights into future directions and emerging areas that require increased research focus.",
+    "pdf_url": "https://arxiv.org/pdf/2103.15750v2",
+    "published": "2021-03-25"
+  },
+  "1701.07910v2": {
+    "title": "Combining Envelope Methodology and Aster Models for Variance Reduction in Life History Analyses",
+    "authors": [
+      "Daniel J. Eck",
+      "Charles J. Geyer",
+      "R. Dennis Cook"
+    ],
+    "summary": "Precise estimation of expected Darwinian fitness, the expected lifetime number of offspring of organism, is a central component of life history analysis. The aster model serves as a defensible statistical model for distributions of Darwinian fitness. The aster model is equipped to incorporate the major life stages an organism travels through which separately may effect Darwinian fitness. Envelope methodology reduces asymptotic variability by establishing a link between unknown parameters of interest and the asymptotic covariance matrices of their estimators. It is known both theoretically and in applications that incorporation of envelope methodology reduces asymptotic variability. We develop an envelope framework, including a new envelope estimator, that is appropriate for aster analyses. The level of precision provided from our methods allows researchers to draw stronger conclusions about the driving forces of Darwinian fitness from their life history analyses than they could with the aster model alone. Our methods are illustrated on a simulated dataset and a life history analysis of \\emph{Mimulus guttatus} flowers is provided. Useful variance reduction is obtained in both analyses.",
+    "pdf_url": "https://arxiv.org/pdf/1701.07910v2",
+    "published": "2017-01-27"
+  }
+}

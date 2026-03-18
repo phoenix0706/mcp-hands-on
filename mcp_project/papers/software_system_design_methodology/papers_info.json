@@ -1,0 +1,61 @@
+{
+  "2406.04710v2": {
+    "title": "Morescient GAI for Software Engineering (Extended Version)",
+    "authors": [
+      "Marcus Kessel",
+      "Colin Atkinson"
+    ],
+    "summary": "The ability of Generative AI (GAI) technology to automatically check, synthesize and modify software engineering artifacts promises to revolutionize all aspects of software engineering. Using GAI for software engineering tasks is consequently one of the most rapidly expanding fields of software engineering research, with over a hundred LLM-based code models having been published since 2021. However, the overwhelming majority of existing code models share a major weakness - they are exclusively trained on the syntactic facet of software, significantly lowering their trustworthiness in tasks dependent on software semantics. To address this problem, a new class of \"Morescient\" GAI is needed that is \"aware\" of (i.e., trained on) both the semantic and static facets of software. This, in turn, will require a new generation of software observation platforms capable of generating large quantities of execution observations in a structured and readily analyzable way. In this paper, we present a vision and roadmap for how such \"Morescient\" GAI models can be engineered, evolved and disseminated according to the principles of open science.",
+    "pdf_url": "https://arxiv.org/pdf/2406.04710v2",
+    "published": "2024-06-07"
+  },
+  "1307.4695v1": {
+    "title": "A Design Methodology for Software Measurement Programs",
+    "authors": [
+      "Alejandro Sanchez Guinea"
+    ],
+    "summary": "Software measurement programs have emerged as compounds of several measurement activities that are pursued as part of a combined effort of several parties within a software organization, based on interests that the organization has regarding the assessment of the different elements that intervene in the development of software.\n  This paper recognizes design of measurement programs as an essential activity that, up until now, has been studied extensively, however, only in what respects to the content of the programs. In addition, proper specification for this kind of programs, accounting for preciseness and unambiguity, to facilitate maintenance, evolution, and execution has not been thoroughly considered. A methodology for designing programs that embody these and some other desirable features is presented. The methodology is built in solid ground. From software measurement literature, a goal-oriented approach is considered for building the content of the program. On the other hand, a successful technique from software development as modularization is utilized to give coherent structure to the measurement program.",
+    "pdf_url": "https://arxiv.org/pdf/1307.4695v1",
+    "published": "2013-07-17"
+  },
+  "2005.06510v1": {
+    "title": "Many-Objective Software Remodularization using NSGA-III",
+    "authors": [
+      "Mohamed Wiem Mkaouer",
+      "Marouane Kessentini",
+      "Adnan Shaout",
+      "Patrice Koligheu",
+      "Slim Bechikh",
+      "Kalyanmoy Deb",
+      "Ali Ouni"
+    ],
+    "summary": "Software systems nowadays are complex and difficult to maintain due to continuous changes and bad design choices. To handle the complexity of systems, software products are, in general, decomposed in terms of packages/modules containing classes that are dependent. However, it is challenging to automatically remodularize systems to improve their maintainability. The majority of existing remodularization work mainly satisfy one objective which is improving the structure of packages by optimizing coupling and cohesion. In addition, most of existing studies are limited to only few operation types such as move class and split packages. Many other objectives, such as the design semantics, reducing the number of changes and maximizing the consistency with development change history, are important to improve the quality of the software by remodularizing it. In this paper, we propose a novel many-objective search-based approach using NSGA-III. The process aims at finding the optimal remodularization solutions that improve the structure of packages, minimize the number of changes, preserve semantics coherence, and re-use the history of changes. We evaluate the efficiency of our approach using four different open-source systems and one automotive industry project, provided by our industrial partner, through a quantitative and qualitative study conducted with software engineers.",
+    "pdf_url": "https://arxiv.org/pdf/2005.06510v1",
+    "published": "2020-05-13"
+  },
+  "1911.04016v2": {
+    "title": "Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society",
+    "authors": [
+      "Raula Gaikovina Kula",
+      "Christoph Treude",
+      "Hideaki Hata",
+      "Sebastian Baltes",
+      "Igor Steinmacher",
+      "Marco Aurelio Gerosa",
+      "Winifred Kula Amini"
+    ],
+    "summary": "Software plays a central role in modern societies, with its high economic value and potential for advancing societal change. In this paper, we characterise challenges and opportunities for a country progressing towards entering the global software industry, focusing on Papua New Guinea (PNG). By hosting a Software Engineering workshop, we conducted a qualitative study by recording talks (n=3), employing a questionnaire (n=52), and administering an in-depth focus group session with local actors (n=5). Based on a thematic analysis, we identified challenges as barriers and opportunities for the PNG software engineering community. We also discuss the state of practices and how to make it inclusive for practitioners, researchers, and educators from both the local and global software engineering community.",
+    "pdf_url": "https://arxiv.org/pdf/1911.04016v2",
+    "published": "2019-10-31"
+  },
+  "2108.04311v1": {
+    "title": "Recommender Systems for Software Project Managers",
+    "authors": [
+      "Liang Wei",
+      "Luiz Fernando Capretz"
+    ],
+    "summary": "The design of recommendation systems is based on complex information processing and big data interaction. This personalized view has evolved into a hot area in the past decade, where applications might have been proved to help for solving problem in the software development field. Therefore, with the evolvement of Recommendation System in Software Engineering (RSSE), the coordination of software projects with their stakeholders is improving. This experiment examines four open source recommender systems and implemented a customized recommender engine with two industrial-oriented packages: Lenskit and Mahout. Each of the main functions was examined and issues were identified during the experiment.",
+    "pdf_url": "https://arxiv.org/pdf/2108.04311v1",
+    "published": "2021-08-09"
+  }
+}
